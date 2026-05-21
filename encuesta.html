@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Informe - Formulario</title>
+    <style>
+        /* Fondo general de la página con degradado azul */
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #2b5876, #4e4376);
+            margin: 0;
+            padding: 0;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        /* Barra superior negra/oscura */
+        .barra-superior {
+            background-color: #1a252f;
+            width: 100%;
+            padding: 15px 0;
+            text-align: center;
+            border-bottom: 2px solid #ffffff; /* Línea debajo del título */
+        }
+
+        .barra-superior h1 {
+            color: #ffffff;
+            margin: 0;
+            font-size: 26px;
+            letter-spacing: 1px;
+        }
+
+        /* Botón pequeño de Volver al inicio */
+        .btn-volver {
+            background-color: rgba(255, 255, 255, 0.15);
+            color: white;
+            border: 1px solid rgba(255, 255, 255, 0.4);
+            padding: 6px 12px;
+            font-size: 12px;
+            border-radius: 4px;
+            text-decoration: none;
+            margin: 20px 0;
+            cursor: pointer;
+        }
+        .btn-volver:hover {
+            background-color: rgba(255, 255, 255, 0.25);
+        }
+
+        /* Cuadro de aviso superior (Blanco flotante) */
+        .cuadro-aviso {
+            background-color: #ffffff;
+            color: #333333;
+            max-width: 550px;
+            width: 90%;
+            padding: 15px;
+            text-align: center;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            font-weight: bold;
+            font-size: 14px;
+            margin-bottom: 25px;
+        }
+
+        /* Tarjeta principal del formulario (Blanca con bordes redondeados y sombra) */
+        .contenedor-formulario {
+            background-color: #ffffff;
+            max-width: 550px;
+            width: 90%;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+            box-sizing: border-box;
+            margin-bottom: 40px;
+        }
+
+        /* Estilos de las etiquetas (Labels) */
+        label {
+            display: block;
+            margin-bottom: 6px;
+            font-weight: bold;
+            color: #333333;
+            font-size: 14px;
+        }
+
+        /* Estilos de las cajas de texto e inputs */
+        input[type="text"],
+        input[type="tel"],
+        input[type="email"],
+        textarea {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 20px;
+            border: 1px solid #cccccc;
+            border-radius: 6px;
+            box-sizing: border-box;
+            font-size: 14px;
+            color: #333333;
+        }
+
+        /* Marcador de posición (Placeholder) en gris claro */
+        input::placeholder, textarea::placeholder {
+            color: #999999;
+        }
+
+        /* Contenedor para separar los botones a los extremos */
+        .fila-botones {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-top: 10px;
+        }
+
+        /* Estilo base de los botones */
+        input[type="submit"],
+        input[type="reset"] {
+            padding: 10px 25px;
+            border: none;
+            border-radius: 6px;
+            font-weight: bold;
+            font-size: 14px;
+            cursor: pointer;
+            color: #ffffff;
+            transition: background-color 0.2s;
+        }
+
+        /* Botón Borrar (Rojo opaco) */
+        input[type="reset"] {
+            background-color: #c0392b;
+        }
+        input[type="reset"]:hover {
+            background-color: #a93226;
+        }
+
+        /* Botón Enviar (Verde) */
+        input[type="submit"] {
+            background-color: #27ae60;
+        }
+        input[type="submit"]:hover {
+            background-color: #219150;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="barra-superior">
+        <h1>INFORME</h1>
+    </div>
+
+    <button class="btn-volver">&larr; Volver al inicio</button>
+
+    <div class="cuadro-aviso">
+        Todas sus opiniones se aceptarán con gusto.
+    </div>
+
+    <div class="contenedor-formulario">
+        <form action="" method="post">
+            
+            <label for="nombre">Nombre:</label>
+            <input type="text" id="nombre" name="nombre" placeholder="Escribe tu nombre" required>
+
+            <label for="apellido">Apellido:</label>
+            <input type="text" id="apellido" name="apellido" placeholder="Escribe tu apellido" required>
+
+            <label for="celular_correo">Celular o Correo:</label>
+            <input type="text" id="celular_correo" name="celular_correo" placeholder="Ej. 6561234567 o usuario@tienda.com" required>
+
+            <label for="informacion">Información del problema u opinión:</label>
+            <textarea id="informacion" name="informacion" rows="5" placeholder="Escribe aquí tu problema, sugerencia u opinión detallada..." required></textarea>
+
+            <div class="fila-botones">
+                <input type="reset" value="Borrar todo">
+                <input type="submit" value="Enviar">
+            </div>
+
+        </form>
+    </div>
+
+</body>
+</html>

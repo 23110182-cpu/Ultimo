@@ -1,0 +1,168 @@
+<!doctype html>
+<html>
+<head>
+
+<meta charset="utf-8">
+<title>fps</title>
+
+<style type="text/css">
+	
+        .cuadro-blanco img {
+            width: 100%;       
+            height: 100%;     
+            object-fit: cover;  
+            display: block;    
+        }
+	  
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #000;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        /* 1. Estilo de la Barra Superior */
+        .barra-superior {
+    background-color: #111;
+    padding: 10px 30px;
+    display: flex;
+    align-items: center;
+    border-bottom: 2px solid red;
+    font-size: 20px;
+        }
+
+        .logo-pequeno {
+            height: 40px;
+            margin-right: 15px;
+        }
+
+        .nombre-empresa {
+    color: white;
+    font-weight: 1000;
+    font-size: 50px;
+    text-transform: uppercase;
+    font-style: italic;
+        }
+  
+body {
+    background-image: url(FONDO%20PAGINA%20WEB%201.png);
+}
+
+        .contenedor-cuadros {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .cuadro-blanco {
+            width: 160px;
+            height: 230px;
+            border: 3px solid white;
+            background: rgba(255,255,255,0.1);
+        }
+
+        .caja-juego p {
+            color: white;
+            text-align: center;
+            font-weight: bold;
+            margin-top: 10px;
+        }
+
+        
+        .seccion-tabla {
+            display: flex;
+            justify-content: center;
+            margin-top: 50px;
+            padding-bottom: 50px;
+        }
+
+        table {
+            border-collapse: collapse;
+            width: 90%;
+            border: 2px solid white;
+            color: white;
+        }
+
+        th, td {
+            border: 2px solid white;
+            padding: 15px;
+            text-align: center;
+        }
+
+        th {
+            background-color: #111;
+        }
+</style>
+</head>
+
+<body>
+      <nav class="barra-superior">
+        <h1><a href="../index.html"><img src="LOGO PAGINA.png" class="logo-pequeno" alt="Logo"></a>
+          <span class="nombre-empresa">juegos fps&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;</span></h1>
+    </nav>
+<section class="seccion-top">
+        <h1 style="color: white; text-align: center; font-size: 50px; margin-top: 50px;"><marquee>TOP 5 - FPS</marquee></h1>
+        
+        <div class="contenedor-cuadros">
+            <div class="caja-juego">
+                <div class="cuadro-blanco"><a href="https://store.steampowered.com/app/782330/DOOM_Eternal/"><img src="DOM_ETERNAL.jpg" alt="Juego 1" width="160"></a></div>
+                <p>DOOM Eternal</p>
+            </div>
+            <div class="caja-juego">
+                <div class="cuadro-blanco"><a href="https://playvalorant.com/es-mx/"><img src="VALORAN.jpg" alt="Juego 2"></a></div>
+                <p>Valorant</p>
+            </div>
+            <div class="caja-juego">
+                <div class="cuadro-blanco"><a href="https://store.steampowered.com/app/1962663/Call_of_Duty_Warzone/"><img src="WARZONE.jpg" alt="Juego 3"></a></div>
+                <p>Call of Duty: Warzone</p>
+            </div>
+            <div class="caja-juego">
+                <div class="cuadro-blanco"><a href="https://store.steampowered.com/app/1237970/Titanfall_2/"><img src="TITANFALL2.jpg" alt="Juego 4"></a></div>
+                <p>Titanfall 2</p>
+            </div>
+            <div class="caja-juego">
+                <div class="cuadro-blanco"><a href="https://store.steampowered.com/app/1240440/Halo_Infinite/"><img src="HALO.jpg" alt="Juego 5"></a></div>
+                <p>Halo Infinite</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="seccion-tabla">
+        <table>
+            <thead>
+                <tr>
+                    <th>calificación de juego</th>
+                    <th>ENERO</th>
+                    <th>FEBRERO</th>
+                    <th>MARZO</th>
+                    <th>ABRIL</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td class="estrellas">5 ☆☆☆☆☆</td>
+                    <td>Battlefield 6</td>
+                    <td>Half-Life: Alyx</td>
+                    <td>Metroid Prime 4</td>
+                    <td>BioShock Infinite</td>
+                </tr>
+                <tr>
+                    <td class="estrellas">4 ☆☆☆☆</td>
+                    <td>Ready or Not</td>
+                    <td>RoboCop: Rogue City</td>
+                    <td>Marauders</td>
+                    <td>Borderlands 4</td>
+                </tr>
+                <tr>
+                    <td class="estrellas">3 ☆☆☆</td>
+                    <td>Crime Boss</td>
+                    <td>Delta Force</td>
+                    <td>Starship Troopers</td>
+                    <td>Payday 3</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+</body>
+</html>
